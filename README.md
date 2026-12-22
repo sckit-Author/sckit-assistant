@@ -9,6 +9,7 @@ Official assistant documentationas a user manual and as reference material for A
 | sckit version | Assistant version | File | Date | Description |
 |---|---|---|---|---|
 | v0.0.1 | v00000001 | `sckit_assistant.md` | 2026-01-01 | Assistant for sckit v0.0.1 |
+| v0.1.0 | v2026.12.22.1 | `sckit_assistant.md` | 2026-12-22 | Complete assistant manual for sckit v0.1.0 |
 
 ---
 

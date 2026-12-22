@@ -1,2 +1,3 @@
 Assistant_version	sckit_version	release_tag	file	sha256	date	desc
 v00000001	v0.0.1	v0.0.1-v00000001	sckit_assistant.md	56e3c5aa6cbbc29bbfbac5059bde309728c7d24e63195d56addbcb5d5c3601d7	2026-01-01	Assistant manual for sckit v0.0.1
+v2026.12.22.1	v0.1.0	v0.1.0-v2026.12.22.1	sckit_assistant.md	73feec9dcbe0385c3aafb5d644e6848936e3c24697ce7c884dfb8e9b67972523	2026-12-22	Complete assistant manual for sckit v0.1.0
